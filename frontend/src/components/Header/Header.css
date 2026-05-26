@@ -1,0 +1,74 @@
+.header{
+    height: 34vw;
+    
+    background:url('./bg8.jpg') no-repeat center;
+    background-size: 100%;
+    position: relative;
+    border-radius: 20px;
+  }
+  .header-contents{
+      position: absolute;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      gap: 1.5vw;
+      max-width: 50%;
+      bottom: 10%;
+      left: 6vw;
+      animation: fadeIn 3s;
+  }
+  .header-compo{
+    position: absolute;
+    width: 500px;
+    right: 190px;
+    bottom: 0;
+    opacity: 90%;
+  }
+  .header-contents h2{
+    font-weight: 500;
+    color: tomato;
+    font-size: max(4.5vw, 22px);
+    z-index: 1;
+  }
+  .header-contents p{
+      color: #333333;
+      font-size: 1vw;
+      z-index: 1;
+  }
+  .header-contents button{
+      border: none;
+      color: #747474;
+      font-weight: 500;
+      padding: 1vw 2.3vw;
+      background-color: white;
+      font-size: max(1vw, 13px);
+      border-radius: 50px;
+      
+  }
+  @media (max-width:1050px){
+      .header-contents{
+          max-width: 45%;
+      }
+  }
+  @media (max-width:750px){
+      .header-contents{
+          max-width: 65%;
+      }
+      .header-contents p{
+          display: none;
+      }
+      .header-contents button{
+          padding: 2vw 4vw;
+      }
+        .header-compo{
+            width: 200px;
+            right: 90px;
+        }
+  }
+
+    @media (max-width:490px){
+        .header-compo{
+            width: 140px;
+            right: 60px;
+        }
+    }
